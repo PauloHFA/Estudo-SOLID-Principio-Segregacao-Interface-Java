@@ -1,4 +1,4 @@
-# SOLID #4 — Interface Segregation Principle (ISP)
+# 📐 Estudo-SOLID-Principio-Segregacao-Interface-Java (ISP)
 
 Projeto educacional em Java que compara o mesmo domínio de pedidos em duas versões: uma com uma interface de repositório ampla (`before`) e outra com interfaces definidas para cada papel (`after`).
 
